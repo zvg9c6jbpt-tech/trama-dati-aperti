@@ -1,0 +1,134 @@
+{
+ "esatti": {
+  "Le schede del foglio": "The records in the sheet",
+  "Correzioni": "Corrections",
+  "Esito": "Outcome",
+  "Senza busta": "Without a box",
+  "busta": "box",
+  "buste": "boxes",
+  "scheda": "record",
+  "schede": "records",
+  "fuori": "left out",
+  "Controlla i cambiamenti": "Check the changes",
+  "Il programma ha confrontato il tuo foglio con le regole comuni a tutti i ricercatori. Qui vedi cosa cambierebbe. Per ogni cambiamento scegli se applicare la regola o lasciare le cose come stanno.": "The program compared your sheet with the rules shared by all researchers. Here you see what would change. For each change, choose whether to apply the rule or leave things as they are.",
+  "Comincia dal primo": "Start with the first",
+  "Da decidere": "To decide",
+  "Da controllare": "To check",
+  "Correzioni apportate": "Corrections made",
+  "Il programma le ha già fatte da sole: spazi, maiuscole, punteggiatura, forma dei luoghi, santi e simili. Le ritrovi una per una nel foglio «Registro modifiche» del file salvato.": "The program already made these by itself: spaces, capitals, punctuation, place forms, saints and the like. You will find each one in the «Registro modifiche» sheet of the saved file.",
+  "Da correggere nel tuo foglio": "To fix in your sheet",
+  "La regola propone di cambiare questi testi.": "The rule suggests changing these texts.",
+  "Spazi doppi, maiuscole, punteggiatura: non cambiano il senso.": "Double spaces, capitals, punctuation: they don't change the meaning.",
+  "Qui non si possono sistemare: li trovi nel foglio «Da correggere» del file salvato.": "These cannot be fixed here: you will find them in the «To fix» sheet of the saved file.",
+  "Nel tuo foglio": "In your sheet",
+  "La regola propone": "The rule suggests",
+  "Perché": "Why",
+  "Che cosa fare con questo cambiamento": "What to do with this change",
+  "Applica la regola": "Apply the rule",
+  "Lascia com'è": "Leave as is",
+  "Scrivo io": "I'll write it",
+  "Da guardare": "To look at",
+  "Regola applicata": "Rule applied",
+  "Lasciata com'era (scelta tua)": "Left as it was (your choice)",
+  "Scritta da te": "Written by you",
+  "Vedi la cella": "See the cell",
+  "Nascondi le celle": "Hide the cells",
+  "(da decidere)": "(to decide)",
+  "Al posto del pezzo che cambia": "In place of the part that changes",
+  "Scrivo questo": "I'll write this",
+  "Sì, vale per tutte": "Yes, for all of them",
+  "No, lascio com'è": "No, I'll leave it",
+  "Sì, applica": "Yes, apply",
+  "No, torno indietro": "No, go back",
+  "Non c'è niente da controllare.": "There is nothing to check.",
+  "Regola applicata a tutti i restanti": "Rule applied to all the rest",
+  "Il programma ha trovato un dubbio, di solito su un nome, e non vuole indovinare. Scrivi tu la forma giusta oppure lascia la cella com'è.": "The program found a doubt, usually about a name, and does not want to guess. Write the right form yourself, or leave the cell as it is.",
+  "Esce il testo che hai scritto in un altro cambiamento": "The text you wrote in another change is used"
+ },
+ "modelli": [
+  {
+   "re": "^(\\d+) (?:scheda|schede)$",
+   "en": "$1 records",
+   "en1": "$1 record"
+  },
+  {
+   "re": "^(\\d+) fuori$",
+   "en": "$1 left out"
+  },
+  {
+   "re": "^(\\d+) campo fondamentale vuoto, da compilare nel tuo foglio$",
+   "en": "$1 key field empty, to fill in your sheet"
+  },
+  {
+   "re": "^(\\d+) campi fondamentali vuoti, da compilare nel tuo foglio$",
+   "en": "$1 key fields empty, to fill in your sheet"
+  },
+  {
+   "re": "^(\\d+) da correggere nel tuo foglio$",
+   "en": "$1 to fix in your sheet"
+  },
+  {
+   "re": "^(\\d+) cell[ae]$",
+   "en": "$1 cells",
+   "en1": "$1 cell"
+  },
+  {
+   "re": "^Vedi le (\\d+) celle$",
+   "en": "See the $1 cells"
+  },
+  {
+   "re": "^Mancano (\\d+) cambiament[io] da guardare e (\\d+) da decidere\\.$",
+   "en": "$1 changes still to look at and $2 to decide.",
+   "en1": "$1 change still to look at and $2 to decide."
+  },
+  {
+   "re": "^Manc(?:a|ano) (\\d+) cambiament[io] da guardare\\.$",
+   "en": "$1 changes still to look at.",
+   "en1": "$1 change still to look at."
+  },
+  {
+   "re": "^Manc(?:a|ano) (\\d+) cambiament[io] da decidere\\.$",
+   "en": "$1 changes still to decide.",
+   "en1": "$1 change still to decide."
+  },
+  {
+   "re": "^Hai guardato tutto\\. Regola applicata in (\\d+) cell[ae], lasciate come stavano (\\d+), scritte da te (\\d+)\\.$",
+   "en": "You have looked at everything. Rule applied in $1 cells, left as they were: $2, written by you: $3.",
+   "en1": "You have looked at everything. Rule applied in $1 cell, left as they were: $2, written by you: $3."
+  },
+  {
+   "re": "^Va bene a tutti i restanti \\((\\d+)\\)$",
+   "en": "Fine for all the rest ($1)"
+  },
+  {
+   "re": "^Applichi la regola a 1 cambiamento che non hai ancora guardato\\? Riguarda (\\d+) cell[ae]\\.$",
+   "en": "Apply the rule to 1 change you haven't looked at yet? It affects $1 cells.",
+   "en1": "Apply the rule to 1 change you haven't looked at yet? It affects $1 cell."
+  },
+  {
+   "re": "^Applichi la regola ai (\\d+) cambiamenti che non hai ancora guardato\\? Riguardano (\\d+) cell[ae]\\.$",
+   "en": "Apply the rule to the $1 changes you haven't looked at yet? They affect $2 cells."
+  },
+  {
+   "re": "^Hai già deciso (\\d+) cell[ae] in modo diverso: cambiando, vale per tutte\\.$",
+   "en": "You already decided $1 cells differently: changing the choice applies to all of them.",
+   "en1": "You already decided $1 cell differently: changing the choice applies to all of them."
+  },
+  {
+   "re": "^(\\d+) con la regola, (\\d+) com'è, (\\d+) scritte da te$",
+   "en": "$1 with the rule, $2 as is, $3 written by you"
+  },
+  {
+   "re": "^(\\d+) con la regola, (\\d+) com'è$",
+   "en": "$1 with the rule, $2 as is"
+  },
+  {
+   "re": "^(\\d+) con la regola, (\\d+) scritte da te$",
+   "en": "$1 with the rule, $2 written by you"
+  },
+  {
+   "re": "^(\\d+) com'è, (\\d+) scritte da te$",
+   "en": "$1 as is, $2 written by you"
+  }
+ ]
+}

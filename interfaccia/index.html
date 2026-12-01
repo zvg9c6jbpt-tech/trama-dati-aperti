@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; font-src 'self'; img-src 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trama Dati aperti</title>
+<link rel="stylesheet" href="condiviso/fonti.css">
+<link rel="stylesheet" href="condiviso/stile.css">
+<link rel="stylesheet" href="condiviso/contenuto-foglio.css">
+<link rel="stylesheet" href="dati-aperti.css">
+</head>
+<body>
+<aside class="dorso">
+  <div class="marca">Trama Dati aperti</div>
+  <button type="button" id="inglese" class="lingua no-trad" aria-pressed="false" title="Interface language">English</button>
+  <div class="selettore" id="selettore" hidden>
+    <button type="button" id="cambia" class="sel-btn" title="Apri un altro archivio"><small>Archivio</small><span id="archivio-nome" class="no-trad"></span></button>
+  </div>
+  <nav id="dorso" role="tablist" aria-label="Sezioni" aria-orientation="vertical" hidden>
+    <button role="tab" data-sez="fondi" aria-selected="true">Fondi</button>
+    <button role="tab" data-sez="schede" aria-selected="false">Schede</button>
+    <button role="tab" data-sez="recap" aria-selected="false">Recap</button>
+  </nav>
+</aside>
+<div id="messaggio" role="status" aria-live="polite"></div>
+<main>
+  <section class="pannello" id="p-vuoto">
+    <h2>Apri un fondo</h2>
+    <p class="sotto">Scegli il file di un archivio di Trama (un file .sqlite). Si legge soltanto: Dati aperti non lo modifica mai.</p>
+    <div class="scelta">
+      <button id="apri" type="button">Apri un fondo</button>
+      <span class="sotto">Poi vedi i fondi, tutte le buste e tutte le schede, e il recap di persone e luoghi.</span>
+    </div>
+  </section>
+
+  <section class="pannello" id="p-fondi" hidden>
+    <h2>Fondi</h2>
+    <p class="fg-conti" id="f-conti"></p>
+    <div id="f-elenco"></div>
+  </section>
+
+  <section class="pannello" id="p-schede" hidden>
+    <div id="s-elenco">
+      <h2>Schede</h2>
+      <div class="barra">
+        <label for="s-fondo">Fondo<select id="s-fondo"></select></label>
+        <label for="s-cerca">Cerca<input id="s-cerca" type="search" placeholder="Cerca nel titolo, nel regesto o tra le persone" autocomplete="off"></label>
+      </div>
+      <p class="fg-conti" id="s-conti"></p>
+      <div class="scroll fg-corpo" id="s-scroll"><table><thead><tr><th scope="col">Fascicolo</th><th scope="col">Titolo</th><th scope="col">Anno</th><th scope="col">Completezza</th></tr></thead><tbody id="s-corpo"></tbody></table></div>
+    </div>
+    <div id="s-scheda" hidden>
+      <button type="button" id="s-indietro" class="secondario">← Torna all'elenco</button>
+      <h2 id="s-titolo" class="dato"></h2>
+      <dl class="campi" id="s-campi"></dl>
+    </div>
+  </section>
+
+  <section class="pannello" id="p-recap" hidden>
+    <div id="r-elenco">
+      <h2>Recap</h2>
+      <div class="barra">
+        <label for="r-fondo">Fondo<select id="r-fondo"></select></label>
+        <div class="tipi" role="group" aria-label="Che cosa">
+          <button type="button" class="secondario" data-tipo="persone" aria-pressed="true">Persone</button>
+          <button type="button" class="secondario" data-tipo="luoghi" aria-pressed="false">Luoghi</button>
+          <button type="button" class="secondario" data-tipo="inquisiti" aria-pressed="false">Inquisiti</button>
+        </div>
+        <label for="r-cerca">Cerca<input id="r-cerca" type="search" placeholder="Cerca un nome…" autocomplete="off"></label>
+      </div>
+      <p class="fg-conti" id="r-conti"></p>
+      <div class="scroll" id="r-scroll"><table><thead><tr><th scope="col">Nome</th><th scope="col">Menzioni</th><th scope="col">Anni</th></tr></thead><tbody id="r-corpo"></tbody></table></div>
+    </div>
+    <div id="r-dettaglio" hidden>
+      <button type="button" id="r-indietro" class="secondario">← Torna al recap</button>
+      <h2 id="r-nome" class="dato"></h2>
+      <p class="nota" id="r-sintesi"></p>
+      <div id="r-corpo-dettaglio"></div>
+    </div>
+  </section>
+</main>
+<script src="condiviso/traduci.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

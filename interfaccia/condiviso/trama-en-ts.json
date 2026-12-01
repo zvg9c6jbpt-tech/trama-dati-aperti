@@ -1,0 +1,269 @@
+{
+ "esatti": {
+  "Cambia…": "Change…",
+  "Questo fondo non ha ancora schede.": "This archive group has no records yet.",
+  "Che cosa vuoi fare?": "What do you want to do?",
+  "Nessuna importazione ancora": "No imports yet",
+  "Nessuna scheda da completare": "No records to complete",
+  "Nessuna copia ancora": "No copies yet",
+  "Apri Gestione": "Open Management",
+  "Fai una copia": "Make a copy",
+  "Foglio": "Sheet",
+  "Revisione": "Review",
+  "Un foglio Excel nel modello a 28 colonne. Ogni scheda conserva il testo di prima.": "An Excel sheet in the 28-column model. Each record keeps the text it had before.",
+  "File .xlsx. Prima di importare vedi dove va ogni scheda.": "An .xlsx file. Before importing you see where each record goes.",
+  "Le schede di «": "The records of «",
+  "» nello stesso modello a 28 colonne: si possono importare di nuovo.": "» in the same 28-column model: they can be imported again.",
+  "Altre schede nuove ▾": "More new records ▾",
+  "Seleziona tutte": "Select all",
+  "Nessuna scheda.": "No records.",
+  "Scegli una scheda dall'elenco.": "Choose a record from the list.",
+  "per scorrere,": "to scroll,",
+  "per salvare.": "to save.",
+  "Citati nelle schede e non nella lista. «Aggiungi» li mette nella lista personale; il resto va corretto nelle schede.": "Cited in the records but not in the list. «Add» puts them in the personal list; the rest must be corrected in the records.",
+  "Tutti i luoghi citati sono nella lista.": "All the places cited are in the list.",
+  "Nessuna anomalia": "No anomalies",
+  "Aggiorna": "Refresh",
+  "Fai un backup ora": "Back up now",
+  "Backup": "Backup",
+  "Nessun backup ancora.": "No backups yet.",
+  "Importazioni": "Imports",
+  "Nessuna importazione ancora.": "No imports yet.",
+  "Toglie tutti i fondi, le schede, le importazioni e le persone. Restano le impostazioni. Prima si salva una copia nella cartella «sicurezza».": "Removes all the archive groups, records, imports and people. Settings stay. A copy is saved first in the «sicurezza» folder.",
+  "Il foglio parla di:": "The sheet is about:",
+  "Trama Lite ha confrontato il foglio con le regole di normalizzazione. Le correzioni": "Trama Lite has compared the sheet with the normalisation rules. Corrections marked",
+  "sicure": "safe",
+  "(di forma) sono già spuntate; quelle": "(form only) are already ticked; those marked",
+  "da controllare": "to check",
+  "cambiano il contenuto e partono spente. Spunta ciò che vuoi correggere: il resto resta com'era.": "change the content and start unticked. Tick what you want corrected: the rest stays as it was.",
+  "da correggere nel foglio": "to correct in the sheet",
+  "Che tipo": "What kind",
+  "Da validare": "To validate",
+  "Da decidere": "To decide",
+  "Da correggere nel foglio": "To correct in the sheet",
+  "Corrette": "Corrected",
+  "Per tipo di problema": "By type of problem",
+  "Maiuscole": "Capitals",
+  "Nomi discordi": "Mismatched names",
+  "Date": "Dates",
+  "Per busta": "By box",
+  "da validare": "to validate",
+  "da decidere": "to decide",
+  "corretta": "corrected",
+  "Perché": "Why",
+  "Scrivi a mano": "Write by hand",
+  "voce prima / dopo ·": "previous / next item ·",
+  "spunta o toglie la spunta ·": "tick or untick ·",
+  "Maiusc": "Shift",
+  "+ clic spunta un intervallo ·": "+ click ticks a range ·",
+  "annulla ·": "undo ·",
+  "svuota la ricerca": "clears the search",
+  "Importa com'è, senza correggere": "Import as is, without correcting",
+  "Scarica file normalizzato, senza importare": "Download normalized file, without importing",
+  "Salva il foglio con tutte le correzioni proposte già applicate, senza importare": "Save the sheet with all proposed corrections already applied, without importing",
+  "Salva il foglio corretto": "Save the corrected sheet",
+  "Scegli un altro foglio": "Choose another sheet",
+  "Valida questa correzione": "Validate this correction",
+  "Applica questa correzione": "Apply this correction",
+  "Ultima azione annullata": "Last action undone",
+  "Niente da annullare": "Nothing to undo",
+  "Nessuna correzione con questi filtri.": "No corrections with these filters.",
+  "Niente in questa voce.": "Nothing here.",
+  "Scegli una correzione dall'elenco.": "Choose a correction from the list.",
+  "Cerca nelle correzioni": "Search the corrections",
+  "Cerca fra le correzioni": "Search the corrections",
+  "Testo della cella": "Cell text",
+  "Usa questo testo": "Use this text",
+  "Lascia stare": "Never mind",
+  "✔ Testo scritto a mano": "✔ Text written by hand",
+  "Lasciata com'era": "Left as it was",
+  "La segnatura va corretta nel foglio originale.": "The shelfmark must be corrected in the original sheet.",
+  "Nessuna proposta: decidi tu.": "No proposal: you decide.",
+  "(vuoto)": "(empty)",
+  "‹ Prima": "‹ Previous",
+  "Dopo ›": "Next ›",
+  "Pagina precedente": "Previous page",
+  "Pagina successiva": "Next page",
+  "Fondo di lavoro": "Working archive group",
+  "Apri la Schedatura": "Open Cataloguing",
+  "Nessuna busta con schede da completare.": "No box with records to complete.",
+  "Tutto a posto: niente da fare ora.": "All fine: nothing to do now.",
+  "Recap": "Recap",
+  "Apri il Recap": "Open the Recap",
+  "Apri il Recap dei luoghi": "Open the places Recap",
+  "Chi e dove compare nelle schede, e in quante.": "Who and where appears in the records, and in how many.",
+  "Inquisiti": "Accused",
+  "Tutte le persone citate": "All the people cited",
+  "Cerca un nome…": "Search for a name…",
+  "A–Z": "A–Z",
+  "Z–A": "Z–A",
+  "Per menzioni": "By mentions",
+  "Nome": "Name",
+  "Menzioni": "Mentions",
+  "Anni": "Years",
+  "Tutti": "All",
+  "Scegli un nome": "Choose a name",
+  "Il nome scelto mostra gli anni, i reati, chi compare con lui e le sue schede.": "The chosen name shows its years, offences, who appears with it and its records.",
+  "Nel tempo": "Over time",
+  "Reati nelle sue schede": "Offences in its records",
+  "Citati con": "Cited with",
+  "Non è nel vocabolario dei luoghi.": "It is not in the places vocabulary.",
+  "Aggiungi alla lista": "Add to the list",
+  "Nessun nome corrisponde alla ricerca.": "No name matches the search.",
+  "Qui non c'è ancora nessun nome.": "There are no names here yet.",
+  "Nessun inquisito indicizzato in questo fondo: guarda «Tutte le persone citate».": "No accused person is indexed in this archive group: see «All the people cited».",
+  "guardali in Qualità": "see them in Quality",
+  "Questo nome non compare più nelle schede.": "This name no longer appears in the records.",
+  "(senza titolo)": "(untitled)",
+  "senza numeri": "no numbers"
+ },
+ "modelli": [
+  {
+   "re": "^(\\d[\\d.,]*) correzion[ei]$",
+   "en": "$1 corrections",
+   "en1": "$1 correction"
+  },
+  {
+   "re": "^Seleziona le mostrate · (\\d+) di (\\d+) spuntate$",
+   "en": "Select shown · $1 of $2 ticked"
+  },
+  {
+   "re": "^Riga (\\d+)$",
+   "en": "Row $1"
+  },
+  {
+   "re": "^(\\d+) correzion[ei] in questa riga(.*)$",
+   "en": "$1 corrections in this row$2",
+   "en1": "$1 correction in this row$2"
+  },
+  {
+   "re": "^(\\d+) correzion[ei] spuntate su (\\d+) · (\\d+) da validare · (\\d+) da decidere · (\\d+) da correggere nel foglio$",
+   "en": "$1 corrections ticked out of $2 · $3 to validate · $4 to decide · $5 to correct in the sheet"
+  },
+  {
+   "re": "^(\\d+) correzion[ei] non spuntat[ae] rester[àa][a-z]* come nel foglio originale\\.$",
+   "en": "$1 unticked corrections will stay as in the original sheet.",
+   "en1": "$1 unticked correction will stay as in the original sheet."
+  },
+  {
+   "re": "^(\\d+) (?:cosa resta|cose restano) da decidere: (?:uscirà com'era|usciranno com'erano)\\.$",
+   "en": "$1 items are left to decide: they will come out as they were.",
+   "en1": "$1 item is left to decide: it will come out as it was."
+  },
+  {
+   "re": "^(\\d+) schede? in (\\d+) buste? · (\\d+) da completare$",
+   "en": "$1 records in $2 boxes · $3 to complete",
+   "en1": "$1 record in $2 boxes · $3 to complete"
+  },
+  {
+   "re": "^(\\d+) schede$",
+   "en": "$1 records",
+   "en1": "$1 record"
+  },
+  {
+   "re": "^Tutti (\\d+)$",
+   "en": "All $1"
+  },
+  {
+   "re": "^Da completare (\\d+)$",
+   "en": "To complete $1"
+  },
+  {
+   "re": "^Con errori (\\d+)$",
+   "en": "With errors $1"
+  },
+  {
+   "re": "^(\\d+) righe lette: (\\d+) schede nuove, (\\d+) già nel database \\(non si toccano\\), (\\d+) fuori\\.$",
+   "en": "$1 rows read: $2 new records, $3 already in the database (left untouched), $4 outside."
+  },
+  {
+   "re": "^Importa nell'archivio · (\\d+) schede nuove$",
+   "en": "Import into the archive · $1 new records",
+   "en1": "Import into the archive · $1 new record"
+  },
+  {
+   "re": "^(\\d+) casi da vedere in Qualità\\.$",
+   "en": "$1 cases to look at in Quality."
+  },
+  {
+   "re": "^(\\d+) schede incomplete\\.$",
+   "en": "$1 incomplete records."
+  },
+  {
+   "re": "^(\\d+) luoghi fuori dalla lista\\.$",
+   "en": "$1 places outside the list."
+  },
+  {
+   "re": "^Fuori dalla lista \\((\\d+)\\)( ●)?$",
+   "en": "Outside the list ($1)$2"
+  },
+  {
+   "re": "^Schede \\((\\d+)\\)$",
+   "en": "Records ($1)"
+  },
+  {
+   "re": "^Possibili doppioni \\((\\d+)\\): $",
+   "en": "Possible duplicates ($1): "
+  },
+  {
+   "re": "^(\\d+) scheda · (\\d+)$",
+   "en": "1 record · $2"
+  },
+  {
+   "re": "^(\\d+) schede · (\\d+)$",
+   "en": "$1 records · $2"
+  },
+  {
+   "re": "^(\\d+) persone · (\\d+) luoghi$",
+   "en": "$1 people · $2 places"
+  },
+  {
+   "re": "^● fuori dalla lista$",
+   "en": "● outside the list"
+  },
+  {
+   "re": "^Sono mostrate le prime (\\d+)\\.$",
+   "en": "The first $1 are shown."
+  },
+  {
+   "re": "^· (\\d+) scheda$",
+   "en": "· $1 record"
+  },
+  {
+   "re": "^· (\\d+) schede$",
+   "en": "· $1 records"
+  },
+  {
+   "re": "^(\\d+) scheda$",
+   "en": "$1 record"
+  },
+  {
+   "re": "^(\\d+) schede$",
+   "en": "$1 records"
+  },
+  {
+   "re": "^(\\d+) persone · (\\d+) in più di una scheda · (\\d+) in una sola$",
+   "en": "$1 people · $2 in more than one record · $3 in one only"
+  },
+  {
+   "re": "^(\\d+) su (\\d+) persone$",
+   "en": "$1 of $2 people"
+  },
+  {
+   "re": "^(\\d+) inquisiti · (\\d+) in più di una scheda · (\\d+) in una sola$",
+   "en": "$1 accused · $2 in more than one record · $3 in one only"
+  },
+  {
+   "re": "^(\\d+) su (\\d+) inquisiti$",
+   "en": "$1 of $2 accused"
+  },
+  {
+   "re": "^(\\d+) luoghi · (\\d+) in più di una scheda · (\\d+) in una sola$",
+   "en": "$1 places · $2 in more than one record · $3 in one only"
+  },
+  {
+   "re": "^(\\d+) su (\\d+) luoghi$",
+   "en": "$1 of $2 places"
+  }
+ ]
+}

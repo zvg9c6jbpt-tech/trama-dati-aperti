@@ -1,0 +1,62 @@
+{
+  "name": "trama-dati-aperti",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Apre un archivio di Trama (un file .sqlite) in sola lettura: fondi, schede, recap, esportazione. Non modifica mai il file.",
+  "type": "module",
+  "main": "dist/principale.js",
+  "scripts": {
+    "compila": "tsc -p .",
+    "prova": "vitest run",
+    "pacchetto:mac": "npm run compila && electron-builder --mac zip --arm64",
+    "test": "vitest run"
+  },
+  "dependencies": {
+    "trama-nucleo": "github:zvg9c6jbpt-tech/trama-nucleo"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.7",
+    "electron": "45.5.0",
+    "electron-builder": "^26.18.0",
+    "jsdom": "^31.0.1",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.1"
+  },
+  "build": {
+    "appId": "it.trama.datiaperti",
+    "productName": "Trama Dati aperti",
+    "files": [
+      "dist/**",
+      "interfaccia/**",
+      "package.json",
+      "!**/dati-sviluppo/**",
+      "!**/node_modules/trama-nucleo/prove/**",
+      "!**/node_modules/trama-nucleo/src/**"
+    ],
+    "mac": {
+      "target": [
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "identity": null,
+      "category": "public.app-category.productivity",
+      "artifactName": "Trama-Dati-aperti-${version}-mac-${arch}.${ext}"
+    },
+    "directories": {
+      "output": "pacchetti"
+    },
+    "electronVersion": "45.5.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zvg9c6jbpt-tech/trama-dati-aperti.git"
+  },
+  "allowScripts": {
+    "electron@45.5.0": true
+  }
+}

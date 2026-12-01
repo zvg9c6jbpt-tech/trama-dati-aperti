@@ -1,0 +1,87 @@
+/* La Revisione semplice: una colonna sola, un cambiamento per scheda, un interruttore a tre posizioni.
+   Un colore, un significato: verde = regola applicata, grigio scuro = lasciata com'era per scelta tua, tratteggio e parola = ancora da guardare.
+   Ogni stato porta anche la sua parola e una spunta: il colore da solo non basta. Segue stile.css e lo precisa dove serve. */
+:root {
+  --rv-applica:#1F6F43; --rv-su-applica:#FFFFFF;
+  --rv-lascia:#4A5560; --rv-su-lascia:#FFFFFF;
+  --rv-scrivo:#1F3442; --rv-su-scrivo:#FFFFFF;
+  --rv-attesa:#7A5518;
+}
+@media (prefers-color-scheme: dark) { :root {
+  --rv-applica:#7CCBA0; --rv-su-applica:#0B1216;
+  --rv-lascia:#A5B4BD; --rv-su-lascia:#11181D;
+  --rv-scrivo:#E9B93A; --rv-su-scrivo:#16222B;
+  --rv-attesa:#E3B964;
+} }
+
+#p-revisione.revisione { max-width:62rem; margin-inline:auto; }
+.r-testa { flex:none; display:flex; flex-wrap:wrap; gap:10px 24px; align-items:flex-start; justify-content:space-between; }
+.r-testa h2 { margin:0 0 4px; }
+.r-spiega { margin:0; max-width:62ch; line-height:1.5; color:var(--testo); }
+#r-guida { flex:none; }
+
+#r-elenco { flex:none; overflow:visible; display:flex; flex-direction:column; gap:18px; }
+.r-sez > h3 { display:flex; gap:10px; align-items:baseline; margin:0 0 2px; font:700 1.0625rem var(--titillium); }
+.r-sez-n { font:600 .875rem var(--mono); color:var(--secondario); }
+.r-sez-spiega { margin:0 0 10px; max-width:70ch; color:var(--secondario); font-size:.875rem; }
+.r-gruppi-lista { list-style:none; margin:0; padding:0; display:flex; flex-direction:column; gap:10px; }
+details.r-sez-ripiegata { background:var(--rialzo); border:1px solid var(--bordo); border-radius:var(--raggio); padding:8px 14px; }
+details.r-sez-ripiegata > summary { cursor:pointer; font-weight:600; }
+.r-forma-lista, .r-foglio-lista { list-style:none; margin:6px 0 0; padding:0; display:flex; flex-direction:column; gap:4px; }
+.r-forma-lista li { display:flex; gap:12px; justify-content:space-between; max-width:28rem; }
+.r-foglio-lista li { display:grid; grid-template-columns:minmax(90px,150px) minmax(100px,170px) minmax(0,1fr); gap:2px 12px; align-items:baseline; }
+.r-foglio-lista .sotto { grid-column:1 / -1; font-size:.8125rem; }
+
+/* La scheda di un cambiamento: tratteggiata finché aspetta, piena e colorata a sinistra quando è deciso. */
+.r-gr { display:flex; flex-direction:column; gap:6px; padding:12px 14px; background:var(--carta); border:1px dashed var(--rv-attesa); border-radius:var(--raggio); border-left:4px solid var(--rv-attesa); }
+.r-gr.stato-applica { border-style:solid; border-color:var(--rv-applica); }
+.r-gr.stato-lascia { border-style:solid; border-color:var(--rv-lascia); }
+.r-gr.stato-scrivo { border-style:solid; border-color:var(--rv-scrivo); }
+.r-gr.stato-misto { border-style:solid; border-color:var(--controllo); }
+.r-gr.attiva { box-shadow:0 0 0 2px var(--etichetta); }
+.r-gr-testa { display:flex; gap:12px; justify-content:space-between; align-items:baseline; }
+.r-gr-colonna { font-weight:700; }
+.r-gr-n { font:600 .8125rem var(--mono); color:var(--secondario); white-space:nowrap; }
+.r-gr-riga { margin:0; display:grid; grid-template-columns:9.5rem minmax(0,1fr); gap:0 12px; align-items:baseline; line-height:1.4; }
+.r-et { font-size:.8125rem; color:var(--secondario); }
+.r-gr-prima, .r-gr-dopo { overflow-wrap:anywhere; white-space:pre-wrap; }
+.r-gr-dopo { font-weight:600; }
+.r-gr-perche { color:var(--secondario); font-size:.875rem; }
+
+/* L'interruttore: tre posizioni, quella scelta è piena, porta la spunta e la parola. */
+.r-sw { display:inline-flex; flex-wrap:wrap; margin-top:6px; border:1px solid var(--controllo); border-radius:var(--raggio); overflow:hidden; align-self:flex-start; }
+button.r-sw-b { background:transparent; color:var(--testo); border:0; border-right:1px solid var(--controllo); border-radius:0; padding:8px 16px; min-height:40px; font-weight:600; }
+button.r-sw-b:last-child { border-right:0; }
+button.r-sw-b:hover:not(:disabled) { background:var(--fascia); }
+button.r-sw-b[aria-pressed=true]::before { content:'✓ '; }
+button.r-sw-applica[aria-pressed=true], button.r-sw-applica[aria-pressed=true]:hover { background:var(--rv-applica); color:var(--rv-su-applica); }
+button.r-sw-lascia[aria-pressed=true], button.r-sw-lascia[aria-pressed=true]:hover { background:var(--rv-lascia); color:var(--rv-su-lascia); }
+button.r-sw-scrivo[aria-pressed=true], button.r-sw-scrivo[aria-pressed=true]:hover { background:var(--rv-scrivo); color:var(--rv-su-scrivo); }
+.r-gr-stato { margin:0; font-size:.875rem; font-weight:700; }
+.r-gr-stato.esito-applica { color:var(--rv-applica); }
+.r-gr-stato.esito-lascia { color:var(--rv-lascia); }
+.r-gr-stato.esito-scrivo { color:var(--rv-scrivo); }
+.r-gr-stato.esito-attesa { color:var(--rv-attesa); }
+.r-gr-stato.esito-misto { color:var(--testo); }
+
+button.r-gr-celle { align-self:flex-start; margin-left:0; font-size:.875rem; }
+.r-gr-lista { list-style:none; margin:4px 0 0; padding:8px 0 0; border-top:1px solid var(--bordo); display:flex; flex-direction:column; gap:6px; }
+.r-gr-lista li { display:grid; grid-template-columns:minmax(90px,150px) minmax(0,1fr) auto minmax(0,1fr); gap:2px 10px; align-items:baseline; }
+.r-gr-cella-stato { grid-column:1 / 4; font-size:.8125rem; font-weight:600; color:var(--secondario); }
+.r-gr-lista li > button.link { grid-column:4; justify-self:start; margin:0; }
+.r-gr-conferma { margin:6px 0 0; padding:8px 10px; border-left:3px solid var(--rv-attesa); background:var(--rialzo); font-weight:600; }
+.r-gr-mano { margin-top:6px; }
+.r-gr-mano textarea { width:100%; }
+.r-gr-mano .errore { color:var(--anomalia); font-weight:600; margin:6px 0 0; }
+
+/* La barra in basso: che cosa manca, la scorciatoia e i bottoni. */
+.r-mancano { font-weight:700; }
+#r-nota:not(:empty) { font-size:.8125rem; color:var(--attenzione); }
+.r-conferma-tutti { flex:1 1 100%; padding:8px 10px; border-left:3px solid var(--rv-attesa); background:var(--rialzo); }
+.r-conferma-tutti p { margin:0 0 6px; font-weight:600; }
+@media (max-width: 700px) {
+  .r-gr-riga { grid-template-columns:1fr; }
+  .r-sw { align-self:stretch; } button.r-sw-b { flex:1 1 auto; }
+  .r-foglio-lista li, .r-gr-lista li { grid-template-columns:1fr; }
+  .r-gr-cella-stato, .r-gr-lista li > button.link { grid-column:auto; }
+}

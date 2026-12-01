@@ -1,0 +1,8 @@
+/* L'elenco delle schede del foglio, sopra la Revisione: una sola tabella con una riga di intestazione per busta. */
+.fg { flex:none; margin:0 0 6px; }
+.fg > summary { cursor:pointer; padding:2px 0; }
+.fg-conti { display:flex; flex-wrap:wrap; gap:6px 18px; margin:4px 0 8px; }
+.fg-corpo { max-height:min(40vh,420px); }
+.fg-corpo thead th { position:sticky; top:0; z-index:1; }
+.fg-gruppo th { background:var(--fascia); text-align:left; font-weight:600; border-top:1px solid var(--bordo); }
+.fg-fuori td { color:var(--anomalia); }

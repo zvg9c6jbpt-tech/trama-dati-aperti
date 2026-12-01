@@ -1,0 +1,24 @@
+/* Trama Dati aperti: solo ciò che la pagina ha in più rispetto a stile.css. */
+main > .pannello { max-width:1100px; }
+.barra { display:flex; flex-wrap:wrap; gap:10px 16px; align-items:flex-end; margin:10px 0 12px; }
+.barra label { flex:1 1 220px; max-width:420px; }
+.tipi { display:flex; gap:6px; }
+.tipi button[aria-pressed=true] { background:var(--azione); color:var(--su-azione); }
+#p-vuoto .scelta { display:flex; gap:14px; align-items:center; flex-wrap:wrap; padding:14px; border:1px dashed var(--controllo); border-radius:var(--raggio); background:var(--rialzo); }
+#p-vuoto .scelta .sotto { margin:0; font-size:.8125rem; flex:1 1 220px; }
+#p-vuoto > .sotto { margin:4px 0 18px; max-width:56ch; }
+.fondo { padding:10px 0; border-top:1px solid var(--bordo); display:flex; flex-wrap:wrap; gap:6px 18px; align-items:center; }
+.fondo:first-child { border-top:0; }
+.fondo-nome { flex:1 1 280px; min-width:0; }
+.fondo-nome .sotto { margin-left:8px; }
+.fondo .azioni-revisione { margin:0; }
+#s-corpo tr[data-id], #r-corpo tr[data-nome] { cursor:pointer; }
+#s-corpo tr[data-id]:hover td, #r-corpo tr[data-nome]:hover td { background:var(--rialzo); }
+#s-scroll, #r-scroll { max-height:min(62vh,640px); }
+.campi { display:grid; grid-template-columns:minmax(120px,200px) minmax(0,1fr); gap:0; margin:12px 0 0; border:1px solid var(--bordo); border-radius:var(--raggio); background:var(--carta); }
+.campi dt, .campi dd { margin:0; padding:7px 12px; border-top:1px solid var(--bordo); }
+.campi dt:first-of-type, .campi dd:first-of-type { border-top:0; }
+.campi dt { font-weight:600; color:var(--secondario); background:var(--rialzo); }
+.campi dd { overflow-wrap:anywhere; white-space:pre-wrap; }
+#r-corpo-dettaglio h3 { margin-top:18px; }
+#r-corpo-dettaglio ul { margin:4px 0 0; padding-left:20px; }
